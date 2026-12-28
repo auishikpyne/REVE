@@ -77,7 +77,7 @@ Use Python 3.12 or earlier, because the code imports the `crypt` module that Pyt
 
 ```bash
 git clone https://github.com/auishikpyne/speech-toolkit.git
-cd REVE/bangla_text_normalizer-api
+cd speech-toolkit/bangla_text_normalizer-api
 pip install flask
 python app.py
 ```
