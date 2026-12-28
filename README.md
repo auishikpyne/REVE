@@ -76,7 +76,7 @@ It exists as a Flask app (`bangla_text_normalizer-api`), a browser version (`rev
 Use Python 3.12 or earlier, because the code imports the `crypt` module that Python 3.13 removed.
 
 ```bash
-git clone https://github.com/auishikpyne/REVE.git
+git clone https://github.com/auishikpyne/speech-toolkit.git
 cd REVE/bangla_text_normalizer-api
 pip install flask
 python app.py
